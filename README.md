@@ -13,6 +13,5 @@
 - Health bar above the character.
 - Player strike hits enemies within a 70 px radius; enemies attack at close range with a delay.
 - Zombies chase the player within a 300 px sight radius.
-- After all zombies are destroyed, they respawn with increased health.
-- Walls bound the field — collision with bounce.
-- Victory at score > 6, defeat at zero health.
+- After all zombies are destroyed, they respawn with increased health; each respawned zombie becomes stronger.
+- Victory only if the current result is better than the previous one; defeat at zero health.
